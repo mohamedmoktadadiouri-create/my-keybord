@@ -1,0 +1,27 @@
+body {
+    background-color:#52507996;
+}
+.container {
+    border: 5px solid black;
+    width: fit-content;
+    background-color: black;
+    margin: 50px auto;
+    border-radius: 10px;
+}
+input {
+    margin: 50px auto;
+    transform: translate(445px, 48px);
+    width: 430px;
+    height: 60px;
+    border-radius: 10px;
+}
+#space {
+    width: 426px;
+}
+h1 {
+    display: flex;
+    font-size: 30px;
+    font-weight: bold;
+    justify-self: center;
+    transform: translate(0px,10px);
+}
